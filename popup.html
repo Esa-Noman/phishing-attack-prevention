@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Code Manager</title>
+    <script defer src="popup.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .container { width: 300px; }
+        input, button { width: 100%; margin-bottom: 10px; padding: 8px; }
+        ul { list-style-type: none; padding: 0; }
+        li { background: #f4f4f4; margin: 5px 0; padding: 5px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Website Security Code Manager</h2>
+        <input type="text" id="website" placeholder="Enter your website (e.g., example.com)">
+        <input type="text" id="securityCode" placeholder="Enter security code">
+        <button id="saveBtn">Save</button>
+        <h3>Registered Websites</h3>
+        <ul id="websiteList"></ul>
+    </div>
+</body>
+</html>
