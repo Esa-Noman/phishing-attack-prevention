@@ -28,7 +28,7 @@ console.log(" Tab updated, checking domain:", domain);
                                     if (headerValue === expectedCode) {
                                         console.log("✅ Verified: Security code matches.");
                                     } else {
-                                       console.log("Security code mismatch.", headerValue, "Value of expected code: ", expectedCode);
+                                       
                                         alert("⚠️ Warning: Possible phishing attempt!");
                                     }
                                 })

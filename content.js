@@ -4,7 +4,7 @@ function verifySite() {
     let metaTag = document.querySelector("meta[name='phishing-protection']");
     let scriptCode = window.phishingProtectionCode;
 
-    let expectedCode = "XYZ123SECURECODE"; // The expected code for the company
+    let expectedCode = ""; // The expected code for the company
 
     if (metaTag && metaTag.content === expectedCode) {
         console.log("✅ Verified: Website is authentic.");
